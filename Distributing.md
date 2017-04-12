@@ -1,13 +1,13 @@
 Conditions of Distribution
 ==========================
 
-These rule will become obsolete when superseeded by a newer version or when the version of this package will reach version _1.x.x_, whichever comes first.
+These rules will become obsolete when superseeded by a newer version or when the version of this package will reach version _1.x.x_, whichever comes first.
 
-These conditions are merely suggestions.
+These conditions are merely suggestions. Although I may decide to reject issues directly caused by ignoring them.
 
 Distribution in source code
 ---------------------------
-Do _not_ hesistate to distribute the source as long as you credit me. 👍 
+Do _not_ hesitate to distribute the source as long as you credit me. 👍 
 
 Distribution in package managers
 --------------------------------
